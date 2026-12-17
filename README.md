@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Ajijur Rahman — Java Backend Developer
 
-<!--
-**arahman-codes/arahman-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build secure, database-backed REST APIs and backend systems using **Java**, **Spring Boot**, **Spring Security (JWT)**, and **PostgreSQL**.
 
-Here are some ideas to get you started:
+#### Tech Stack
+- **Languages:** Java (17/21), SQL
+- **Backend:** Spring Boot, Spring Web MVC, Spring Security, Spring Data JPA, Hibernate, JDBC
+- **Databases:** PostgreSQL, Oracle SQL
+- **API & Tools:** REST APIs, OpenAPI / Swagger, Maven, Git, Postman
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Project
+- **[TradeSim](https://tradesim-plum.vercel.app/)** — Stock Trading Simulator built with **Java 21, Spring Boot, Spring Security (JWT), PostgreSQL**, live 5-second price simulation, and real-time portfolio P&L tracking.
+
+#### Connect with me
+- LinkedIn: https://www.linkedin.com/in/ajijur-rahman-0a58b43a7/
